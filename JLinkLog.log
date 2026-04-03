@@ -1,0 +1,212 @@
+T04A4 000:000.484   SEGGER J-Link V8.12f Log File
+T04A4 000:000.612   DLL Compiled: Feb 12 2025 13:34:40
+T04A4 000:000.619   Logging started @ 2026-03-18 09:51
+T04A4 000:000.625   Process: C:\Users\LWX\.eclipse\com.renesas.platform_1264228755\DebugComp\RA\e2-server-gdb.exe
+T04A4 000:000.635 - 0.630ms 
+T04A4 000:000.648 JLINK_GetDLLVersion()
+T04A4 000:000.653 - 0.006ms returns 81206
+T04A4 000:004.811 JLINK_OpenEx(...)
+T04A4 000:014.456   Firmware: J-Link V9 compiled Dec  8 2023 20:16:22
+T04A4 000:014.944   Firmware: J-Link V9 compiled Dec  8 2023 20:16:22
+T04A4 000:015.070   Decompressing FW timestamp took 102 us
+T04A4 000:020.449   Hardware: V9.70
+T04A4 000:020.472   S/N: 602720264
+T04A4 000:020.484   OEM: SEGGER
+T04A4 000:020.497   Feature(s): GDB, RDI, FlashBP, FlashDL, JFlash
+T04A4 000:020.968   Bootloader: (FW returned invalid version)
+T04A4 000:021.645   TELNET listener socket opened on port 19021
+T04A4 000:021.856   WEBSRV WEBSRV_Init(): Starting webserver thread(s)
+T04A4 000:022.062   WEBSRV Webserver running on local port 19080
+T04A4 000:022.175   Looking for J-Link GUI Server exe at: C:\Users\LWX\.eclipse\com.renesas.platform_1264228755\DebugComp\RA\ARM\Segger_v8.12.6\JLinkGUIServer.exe
+T04A4 000:022.263   Looking for J-Link GUI Server exe at: E:\Renesas\segger\JLink_V912\\JLinkGUIServer.exe
+T04A4 000:022.281   Forking J-Link GUI Server: E:\Renesas\segger\JLink_V912\\JLinkGUIServer.exe
+T04A4 000:132.662   J-Link GUI Server info: "J-Link GUI server V9.12 "
+T04A4 000:135.178 - 130.363ms returns "O.K."
+T04A4 000:135.322 JLINK_ExecCommand("ProjectFile=E:\Renesas\prj\Renesas_Cup_workspace\TD_1_10_debug_test/TD_1_10_debug_test Debug_Flat.jlink", ...). 
+T04A4 000:153.454 - 18.138ms returns 0x00
+T04A4 000:153.845 JLINK_ExecCommand("device=R7FA6M5BH", ...). 
+T04A4 000:154.748   Flash bank @ 0x0100A100: SFL: Parsing sectorization info from ELF file
+T04A4 000:154.760     FlashDevice.SectorInfo[0]: .SectorSize = 0x00000010, .SectorStartAddr = 0x00000000
+T04A4 000:154.769   FlashBank @0x0100A100: Sectorization info from SFL ELF file ignored because sectorization override from DLL / XML file is active.
+T04A4 000:155.184   Flash bank @ 0x60000000: SFL: Parsing sectorization info from ELF file
+T04A4 000:155.195     FlashDevice.SectorInfo[0]: .SectorSize = 0x00010000, .SectorStartAddr = 0x00000000
+T04A4 000:159.013   Device "R7FA6M5BH" selected.
+T04A4 000:159.451 - 5.592ms returns 0x00
+T04A4 000:159.467 JLINK_TIF_GetAvailable(...)
+T04A4 000:159.619 - 0.151ms 
+T04A4 000:159.636 JLINK_TIF_Select(JLINKARM_TIF_SWD)
+T04A4 000:160.072 - 0.436ms returns 0x00
+T04A4 000:160.089 JLINK_SetSpeed(4000)
+T04A4 000:160.151 - 0.063ms 
+T04A4 000:160.172 JLINK_ReadMem(0xE000EDF0, 0x4 Bytes, ...)
+T04A4 000:160.333   ConfigTargetSettings() start
+T04A4 000:160.346    J-Link Script File: Executing ConfigTargetSettings()
+T04A4 000:160.354   Configuring FlashDLNoRMWThreshold=0x200 in order to make sure that option bytes programming is done via read-modify-write
+T04A4 000:166.670   ConfigTargetSettings() end - Took 6.32ms
+T04A4 000:166.682   InitTarget() start
+T04A4 000:166.691    J-Link Script File: Executing InitTarget()
+T04A4 000:166.697   SWD selected. Executing JTAG -> SWD switching sequence.
+T04A4 000:168.059   DAP initialized successfully.
+T04A4 000:168.082   Determining TrustZone configuration...
+T04A4 000:168.781     Secure Debug: Enabled (SSD)
+T04A4 000:168.796   Determining currently configured transfer type by reading the AHB-AP CSW register.
+T04A4 000:169.453     --> Correct transfer type configured. Done.
+T04A4 000:169.467   InitTarget() end - Took 2.77ms
+T04A4 000:169.914   Found SW-DP with ID 0x6BA02477
+T04A4 000:171.446   DPIDR: 0x6BA02477
+T04A4 000:171.471   CoreSight SoC-400 or earlier
+T04A4 000:171.490   Scanning AP map to find all available APs
+T04A4 000:172.107   AP[2]: Stopped AP scan as end of AP map has been reached
+T04A4 000:172.119   AP[0]: AHB-AP (IDR: 0x84770001, ADDR: 0x00000000)
+T04A4 000:172.127   AP[1]: APB-AP (IDR: 0x54770002, ADDR: 0x01000000)
+T04A4 000:172.135   Iterating through AP map to find AHB-AP to use
+T04A4 000:172.863   AP[0]: Core found
+T04A4 000:172.887   AP[0]: AHB-AP ROM base: 0xE00FE000
+T04A4 000:173.335   CPUID register: 0x410FD214. Implementer code: 0x41 (ARM)
+T04A4 000:173.353   Feature set: Mainline
+T04A4 000:173.735   Cache: No cache
+T04A4 000:173.762   Found Cortex-M33 r0p4, Little endian.
+T04A4 000:174.020   -- Max. mem block: 0x00010C20
+T04A4 000:174.502   
+  ***** Warning: 
+T04A4 000:174.523   Cortex-M (ARMv8-M and later): The connected J-Link (S/N 602720264) uses an old firmware module that does not handle I/D-cache correctly. Proper debugging functionality cannot be guaranteed if cache is enabled
+T04A4 000:174.546   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T04A4 000:174.811   CPU_WriteMem(4 bytes @ 0xE000EDF0)
+T04A4 000:175.074   CPU_ReadMem(4 bytes @ 0xE0002000)
+T04A4 000:175.333   FPUnit: 8 code (BP) slots and 0 literal slots
+T04A4 000:175.349   CPU_ReadMem(4 bytes @ 0xE000EDFC)
+T04A4 000:175.593   CPU_WriteMem(4 bytes @ 0xE000EDFC)
+T04A4 000:175.852   CPU_ReadMem(4 bytes @ 0xE0001000)
+T04A4 000:176.087   CPU_ReadMem(4 bytes @ 0xE0001000)
+T04A4 000:176.327   CPU_ReadMem(4 bytes @ 0xE0001028)
+T04A4 000:176.564   CPU_ReadMem(4 bytes @ 0xE0001038)
+T04A4 000:176.824   CPU_ReadMem(4 bytes @ 0xE0001048)
+T04A4 000:177.079   CPU_ReadMem(4 bytes @ 0xE0001058)
+T04A4 000:177.337   CPU_WriteMem(4 bytes @ 0xE0001000)
+T04A4 000:177.604   CPU_ReadMem(4 bytes @ 0xE000ED88)
+T04A4 000:177.871   CPU_WriteMem(4 bytes @ 0xE000ED88)
+T04A4 000:178.161   CPU_ReadMem(4 bytes @ 0xE000ED88)
+T04A4 000:178.452   CPU_WriteMem(4 bytes @ 0xE000ED88)
+T04A4 000:178.753   CPU_ReadMem(4 bytes @ 0xE000EFB8)
+T04A4 000:178.997   Security extension: implemented
+T04A4 000:179.007   Secure debug: enabled
+T04A4 000:179.015   CoreSight components:
+T04A4 000:179.022   ROMTbl[0] @ E00FE000
+T04A4 000:179.030   CPU_ReadMem(64 bytes @ 0xE00FE000)
+T04A4 000:179.526   CPU_ReadMem(32 bytes @ 0xE0044FE0)
+T04A4 000:179.901   CPU_ReadMem(4 bytes @ 0xE0044FBC)
+T04A4 000:180.136   CPU_ReadMem(4 bytes @ 0xE0044FCC)
+T04A4 000:180.369   [0][0]: E0044000 CID B105900D PID 005BB906 DEVARCH 00000000 DEVTYPE 14 CTI (?)
+T04A4 000:180.391   CPU_ReadMem(32 bytes @ 0xE0047FE0)
+T04A4 000:180.787   CPU_ReadMem(4 bytes @ 0xE0047FBC)
+T04A4 000:181.048   CPU_ReadMem(4 bytes @ 0xE0047FCC)
+T04A4 000:181.305   [0][1]: E0047000 CID B105900D PID 003BB908 DEVARCH 00000000 DEVTYPE 12 CSTF
+T04A4 000:181.326   CPU_ReadMem(32 bytes @ 0xE0048FE0)
+T04A4 000:181.725   CPU_ReadMem(4 bytes @ 0xE0048FBC)
+T04A4 000:182.210   CPU_ReadMem(4 bytes @ 0xE0048FCC)
+T04A4 000:182.489   [0][2]: E0048000 CID B105900D PID 001BB961 DEVARCH 00000000 DEVTYPE 21 TMC
+T04A4 000:182.512   CPU_ReadMem(32 bytes @ 0xE0049FE0)
+T04A4 000:182.886   [0][3]: E0049000 CID B105F00D PID 001BB101 TSG
+T04A4 000:182.900   CPU_ReadMem(32 bytes @ 0xE0040FE0)
+T04A4 000:183.325   CPU_ReadMem(4 bytes @ 0xE0040FBC)
+T04A4 000:183.595   CPU_ReadMem(4 bytes @ 0xE0040FCC)
+T04A4 000:183.830   [0][4]: E0040000 CID B105900D PID 000BBD21 DEVARCH 00000000 DEVTYPE 11 TPIU
+T04A4 000:183.839   CPU_ReadMem(32 bytes @ 0xE00FFFE0)
+T04A4 000:184.184   [0][5]: E00FF000 CID B105100D PID 000BB4C9 ROM Table
+T04A4 000:184.193   ROMTbl[1] @ E00FF000
+T04A4 000:184.201   CPU_ReadMem(64 bytes @ 0xE00FF000)
+T04A4 000:184.737   CPU_ReadMem(32 bytes @ 0xE000EFE0)
+T04A4 000:185.121   CPU_ReadMem(4 bytes @ 0xE000EFBC)
+T04A4 000:185.354   CPU_ReadMem(4 bytes @ 0xE000EFCC)
+T04A4 000:185.682   [1][0]: E000E000 CID B105900D PID 000BBD21 DEVARCH 47702A04 DEVTYPE 00 Cortex-M33
+T04A4 000:185.706   CPU_ReadMem(32 bytes @ 0xE0001FE0)
+T04A4 000:186.098   CPU_ReadMem(4 bytes @ 0xE0001FBC)
+T04A4 000:186.343   CPU_ReadMem(4 bytes @ 0xE0001FCC)
+T04A4 000:186.593   [1][1]: E0001000 CID B105900D PID 000BBD21 DEVARCH 47701A02 DEVTYPE 00 DWT
+T04A4 000:186.615   CPU_ReadMem(32 bytes @ 0xE0002FE0)
+T04A4 000:186.994   CPU_ReadMem(4 bytes @ 0xE0002FBC)
+T04A4 000:187.294   CPU_ReadMem(4 bytes @ 0xE0002FCC)
+T04A4 000:187.545   [1][2]: E0002000 CID B105900D PID 000BBD21 DEVARCH 47701A03 DEVTYPE 00 FPB
+T04A4 000:187.574   CPU_ReadMem(32 bytes @ 0xE0000FE0)
+T04A4 000:187.948   CPU_ReadMem(4 bytes @ 0xE0000FBC)
+T04A4 000:188.171   CPU_ReadMem(4 bytes @ 0xE0000FCC)
+T04A4 000:188.445   [1][3]: E0000000 CID B105900D PID 000BBD21 DEVARCH 47701A01 DEVTYPE 43 ITM
+T04A4 000:188.461   CPU_ReadMem(32 bytes @ 0xE0041FE0)
+T04A4 000:188.821   CPU_ReadMem(4 bytes @ 0xE0041FBC)
+T04A4 000:189.050   CPU_ReadMem(4 bytes @ 0xE0041FCC)
+T04A4 000:189.452   [1][5]: E0041000 CID B105900D PID 002BBD21 DEVARCH 47724A13 DEVTYPE 13 ETM
+T04A4 000:189.471   CPU_ReadMem(32 bytes @ 0xE0042FE0)
+T04A4 000:189.848   CPU_ReadMem(4 bytes @ 0xE0042FBC)
+T04A4 000:190.095   CPU_ReadMem(4 bytes @ 0xE0042FCC)
+T04A4 000:190.367   [1][6]: E0042000 CID B105900D PID 000BBD21 DEVARCH 47701A14 DEVTYPE 14 CSS600-CTI
+T04A4 000:190.430   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T04A4 000:190.716   Data:  01 00 10 01
+T04A4 000:190.733   Debug reg: DHCSR
+T04A4 000:190.746 - 30.573ms returns 0
+T04A4 000:190.772 JLINK_ReadMem(0x400E002C, 0x4 Bytes, ...)
+T04A4 000:190.785   CPU_ReadMem(4 bytes @ 0x400E002C)
+T04A4 000:191.050   Data:  01 00 00 00
+T04A4 000:191.066 - 0.294ms returns 0
+T04A4 000:191.111 JLINK_ReadMem(0xE000EDF0, 0x4 Bytes, ...)
+T04A4 000:191.119   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T04A4 000:191.343   Data:  01 00 10 01
+T04A4 000:191.352   Debug reg: DHCSR
+T04A4 000:191.360 - 0.248ms returns 0
+T04A4 000:191.389 JLINK_ReadMem(0xE000EDF0, 0x4 Bytes, ...)
+T04A4 000:191.397   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T04A4 000:191.639   Data:  01 00 10 01
+T04A4 000:191.648   Debug reg: DHCSR
+T04A4 000:191.656 - 0.266ms returns 0
+T04A4 000:191.663 JLINK_ReadMem(0x400E001C, 0x4 Bytes, ...)
+T04A4 000:191.670   CPU_ReadMem(4 bytes @ 0x400E001C)
+T04A4 000:191.922   Data:  00 FC FF 00
+T04A4 000:191.945 - 0.281ms returns 0
+T04A4 000:191.964 JLINK_ReadMem(0xE000EDF0, 0x4 Bytes, ...)
+T04A4 000:191.978   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T04A4 000:192.304   Data:  01 00 10 01
+T04A4 000:192.318   Debug reg: DHCSR
+T04A4 000:192.326 - 0.363ms returns 0
+T04A4 000:192.335 JLINK_ReadMem(0x400E0018, 0x4 Bytes, ...)
+T04A4 000:192.343   CPU_ReadMem(4 bytes @ 0x400E0018)
+T04A4 000:192.591   Data:  00 80 FF 00
+T04A4 000:192.604 - 0.269ms returns 0
+T04A4 000:192.617 JLINK_ReadMem(0xE000EDF0, 0x4 Bytes, ...)
+T04A4 000:192.626   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T04A4 000:192.877   Data:  01 00 10 01
+T04A4 000:192.888   Debug reg: DHCSR
+T04A4 000:192.901 - 0.284ms returns 0
+T04A4 000:192.910 JLINK_ReadMem(0x400E0020, 0x4 Bytes, ...)
+T04A4 000:192.919   CPU_ReadMem(4 bytes @ 0x400E0020)
+T04A4 000:193.158   Data:  00 FC 00 00
+T04A4 000:193.170 - 0.259ms returns 0
+T04A4 000:193.182 JLINK_ReadMem(0xE000EDF0, 0x4 Bytes, ...)
+T04A4 000:193.191   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T04A4 000:193.450   Data:  01 00 10 01
+T04A4 000:193.464   Debug reg: DHCSR
+T04A4 000:193.474 - 0.291ms returns 0
+T04A4 000:193.483 JLINK_ReadMem(0x400E0028, 0x4 Bytes, ...)
+T04A4 000:193.492   CPU_ReadMem(4 bytes @ 0x400E0028)
+T04A4 000:193.735   Data:  00 FC 1F 00
+T04A4 000:193.746 - 0.263ms returns 0
+T04A4 000:193.758 JLINK_ReadMem(0xE000EDF0, 0x4 Bytes, ...)
+T04A4 000:193.766   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T04A4 000:194.003   Data:  01 00 10 01
+T04A4 000:194.017   Debug reg: DHCSR
+T04A4 000:194.027 - 0.269ms returns 0
+T04A4 000:194.037 JLINK_ReadMem(0x400E0024, 0x4 Bytes, ...)
+T04A4 000:194.058   CPU_ReadMem(4 bytes @ 0x400E0024)
+T04A4 000:194.331   Data:  00 E0 1F 00
+T04A4 000:194.340 - 0.303ms returns 0
+T04A4 000:194.350 JLINK_ReadMem(0xE000EDF0, 0x4 Bytes, ...)
+T04A4 000:194.357   CPU_ReadMem(4 bytes @ 0xE000EDF0)
+T04A4 000:194.593   Data:  01 00 10 01
+T04A4 000:194.606   Debug reg: DHCSR
+T04A4 000:194.614 - 0.263ms returns 0
+T04A4 000:194.622 JLINK_ReadMem(0x400E002C, 0x4 Bytes, ...)
+T04A4 000:194.630   CPU_ReadMem(4 bytes @ 0x400E002C)
+T04A4 000:194.865   Data:  01 00 00 00
+T04A4 000:194.875 - 0.252ms returns 0
+T04A4 000:196.053 JLINK_Close()
+T04A4 000:210.800 - 14.745ms
+T04A4 000:210.833   
+T04A4 000:210.838   Closed
